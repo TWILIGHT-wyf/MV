@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from modules.pixel_surface import sample
 
 sizes={'slate':(195,156),'wine':(132,108),'amber':(80,128),'wood':(80,128)}
-patterns=Path(bpy.data.filepath).stem=='marunouchi_patterns'
+patterns='CX007 / metal' in bpy.data.images
 if patterns:
     from modules.pixel_patterns import generate_pattern as sample
     from modules.pixel_surface import LIGHT

@@ -1,8 +1,8 @@
 # Marunouchi Sadistic HD-2D MV 制作计划
 
-**当前进度：第一阶段进行中，已完成 DS-003。下一项为 CX-008 景深、雾与光晕。**
+**当前进度：第一阶段进行中，已完成 CX-008。下一项为 CX-009 摄像机节奏精调。**
 
-[最新 5 秒预览](previews/patterns/patterns.mp4) · [纹理对比，左 CX-007 右 DS-003](previews/patterns/compare.mp4) · [材质对比，左旧右新](previews/surface/compare.mp4) · [灯光对比，左旧右新](previews/lighting/compare.mp4) · [人物修正前后对比，左旧右新](previews/idle/compare.mp4) · [最新 Blender 工程](marunouchi_patterns.blend) · [长期规范与原曲时间轴](AGENTS.md)
+[最新 5 秒预览](previews/optics/optics.mp4) · [光学效果对比，左旧右新](previews/optics/compare.mp4) · [纹理对比，左 CX-007 右 DS-003](previews/patterns/compare.mp4) · [材质对比，左旧右新](previews/surface/compare.mp4) · [灯光对比，左旧右新](previews/lighting/compare.mp4) · [人物修正前后对比，左旧右新](previews/idle/compare.mp4) · [最新 Blender 工程](marunouchi_optics.blend) · [长期规范与原曲时间轴](AGENTS.md)
 
 正式 MV 使用原曲 **00:20–01:25**，约 65 秒。当前 5 秒无声镜头用于验证风格，场景 01 仍按原曲 00:20–00:27.47 制作。每阶段先展示成果，确认后再进入下一阶段。
 
@@ -25,13 +25,14 @@
 
 - [x] **DS-003 已完成**　DeepSeek 交付五种索引纹理。Codex 完成平铺、跨进程复现、打包重开和镜头验证，金属仅绑定前景护栏。[实渲末帧](previews/patterns/patterns_0120.png) · [独立测试](tests/check_patterns.py)
 
+- [x] **CX-008 已完成**　保持 50 mm 构图，光圈调至 f/0.51。街道纵深方向渐增体积雾，高光分层使用 Fog Glow 与 Bloom，冷暗部配暖色橱窗。[末帧](previews/optics/optics_0120.png) · [参数](modules/optics.py) · [逐帧对焦验证](tests/check_optics.py)
+
 ### 接下来的工作
 
 | 顺序 | 任务 | 负责人 | 状态与验收要点 |
 | --- | --- | --- | --- |
-| 1 | CX-008 景深、雾、光晕与调色 | Codex | **下一项**。保持人物像素边缘和店招可读，检查高光与远景层次 |
-| 2 | CX-009 镜头节奏精调 | Codex | 待开始。沿用 C 方案，检查推进、视差、焦点和结尾停顿 |
-| 3 | CX-011 第一阶段视觉验收 | Codex 与用户 | 待验收。对照 V0.1 展示首、中、尾实渲和 5 秒预览，确认构图、受光、接地、雨水和整体风格 |
+| 1 | CX-009 镜头节奏精调 | Codex | **下一项**。沿用 C 方案，检查推进、视差、焦点和结尾停顿 |
+| 2 | CX-011 第一阶段视觉验收 | Codex 与用户 | 待验收。对照 V0.1 展示首、中、尾实渲和 5 秒预览，确认构图、受光、接地、雨水和整体风格 |
 
 **CX-010 代码审查与整合持续执行。** DS-001、DS-002、DS-003 已通过。后续由用户转交 DeepSeek 任务，双方不同时修改同一文件。Codex 先在隔离副本验证，再整合并保留回滚点。
 
@@ -94,3 +95,4 @@
 | `edfcb3d` | [CX-005 人物待机](marunouchi_idle.blend) | [接地与待机](previews/idle/idle.mp4) |
 | `4af05ab` | [CX-006 灯光与曝光](marunouchi_light.blend) | [灯光版](previews/lighting/light.mp4) |
 | `8210ee5` | [CX-007 材质基线](marunouchi_surface.blend) | [基础纹理](previews/surface/surface.mp4) |
+| `f7b73dd` | [DS-003 五种纹理](marunouchi_patterns.blend) | [纹理版](previews/patterns/patterns.mp4) |
