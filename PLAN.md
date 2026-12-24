@@ -1,8 +1,8 @@
 # Marunouchi Sadistic HD-2D MV 制作计划
 
-**当前进度：第一阶段进行中，已完成 CX-006。下一项是 CX-007 环境像素材质标准。**
+**当前进度：第一阶段进行中，已完成 CX-007。DS-003 待用户转交，Codex 下一项为 CX-008。**
 
-[最新 5 秒预览](previews/lighting/light.mp4) · [灯光对比，左旧右新](previews/lighting/compare.mp4) · [人物修正前后对比，左旧右新](previews/idle/compare.mp4) · [最新 Blender 工程](marunouchi_light.blend) · [长期规范与原曲时间轴](AGENTS.md)
+[最新 5 秒预览](previews/surface/surface.mp4) · [材质对比，左旧右新](previews/surface/compare.mp4) · [灯光对比，左旧右新](previews/lighting/compare.mp4) · [人物修正前后对比，左旧右新](previews/idle/compare.mp4) · [最新 Blender 工程](marunouchi_surface.blend) · [长期规范与原曲时间轴](AGENTS.md)
 
 正式 MV 使用原曲 **00:20–01:25**，约 65 秒。当前 5 秒无声镜头用于验证风格，场景 01 仍按原曲 00:20–00:27.47 制作。每阶段先展示成果，确认后再进入下一阶段。
 
@@ -21,15 +21,16 @@
 
 - [x] **CX-006 已完成**　调整 10 块侧招、展柜和路面亮度，给人物补冷暖光，暂用左侧红色吉他引导视线。[末帧实渲](previews/lighting/light_0120.png) · [灯光参数](modules/lighting.py)
 
+- [x] **CX-007 已完成**　[材质标准与 DS-003 交接提示词](CX007.md)。近景 64、中景 32、远景预留 16 px/m。已实渲湿石板、店面砖墙及木饰面，验证工程内嵌贴图。
+
 ### 接下来的工作
 
 | 顺序 | 任务 | 负责人 | 状态与验收要点 |
 | --- | --- | --- | --- |
-| 1 | CX-007 环境像素材质标准 | Codex | **下一项**。确定近中远景像素密度、调色板和材质接口，用墙面与地砖实渲验证 |
-| 2 | DS-003 程序化像素纹理 | DeepSeek | 等待 CX-007。按标准生成木纹、砖墙、地砖与金属样本，由 Codex 整合 |
-| 3 | CX-008 景深、雾、光晕与调色 | Codex | 待开始。保持人物像素边缘和店招可读，检查高光与远景层次 |
-| 4 | CX-009 镜头节奏精调 | Codex | 待开始。沿用 C 方案，检查推进、视差、焦点和结尾停顿 |
-| 5 | CX-011 第一阶段视觉验收 | Codex 与用户 | 待验收。对照 V0.1 展示首、中、尾实渲和 5 秒预览，确认构图、受光、接地、雨水和整体风格 |
+| 1 | DS-003 程序化像素纹理 | DeepSeek | [待转交](CX007.md)。按标准生成木纹、砖墙、地砖与金属样本，由 Codex 整合 |
+| 2 | CX-008 景深、雾、光晕与调色 | Codex | 待开始。保持人物像素边缘和店招可读，检查高光与远景层次 |
+| 3 | CX-009 镜头节奏精调 | Codex | 待开始。沿用 C 方案，检查推进、视差、焦点和结尾停顿 |
+| 4 | CX-011 第一阶段视觉验收 | Codex 与用户 | 待验收。对照 V0.1 展示首、中、尾实渲和 5 秒预览，确认构图、受光、接地、雨水和整体风格 |
 
 **CX-010 代码审查与整合持续执行。** DS-001、DS-002 已通过。后续由用户转交 DeepSeek 任务，双方不同时修改同一文件。Codex 先在隔离副本验证，再整合并保留回滚点。
 
@@ -90,3 +91,4 @@
 | `ac7b8e4` | [V0.2 C 方案](marunouchi_v02.blend) | [构图与视差](previews/v02/camera_c.mp4) |
 | `6415229` | [C 方案与动态雨水](marunouchi_v02_rain.blend) | [动态涟漪](previews/v02_rain/rain.mp4) |
 | `edfcb3d` | [CX-005 人物待机](marunouchi_idle.blend) | [接地与待机](previews/idle/idle.mp4) |
+| `4af05ab` | [CX-006 灯光与曝光](marunouchi_light.blend) | [灯光版](previews/lighting/light.mp4) |
