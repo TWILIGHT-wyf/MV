@@ -1,0 +1,287 @@
+{
+  "canvas": [
+    96,
+    144
+  ],
+  "anchor": [
+    48,
+    138
+  ],
+  "palette": [
+    "100e1a",
+    "191624",
+    "262235",
+    "383449",
+    "51495b",
+    "766979",
+    "1c202e",
+    "30303f",
+    "414151",
+    "525264",
+    "706d7b",
+    "9992a0",
+    "713e46",
+    "a65750",
+    "d88669",
+    "f3ac82",
+    "f9c49a",
+    "ffe0af",
+    "352036",
+    "671e30",
+    "972c38",
+    "cc4841",
+    "a68171",
+    "d6b992",
+    "f4dfb8",
+    "fff0d4",
+    "603838",
+    "a76a43",
+    "e0aa5a",
+    "ffd484",
+    "47729a",
+    "8fc4cd"
+  ],
+  "fps": 24,
+  "clips": {
+    "walk_3qR": [
+      {
+        "file": "walk/hero_walk_3qR_001.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_002.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_003.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_004.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_005.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_006.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_007.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_008.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_009.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_010.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_011.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_012.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_013.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_014.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_015.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_016.png",
+        "frames": 2
+      }
+    ],
+    "stop_3qR": [
+      {
+        "file": "walk/hero_stop_3qR_001.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_002.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_003.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_004.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_005.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_006.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_007.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_stop_3qR_008.png",
+        "frames": 2
+      }
+    ],
+    "brake_3qR": [
+      {
+        "file": "walk/hero_walk_3qR_001.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_002.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_003.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_004.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_005.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_006.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_007.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_008.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_009.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_010.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_011.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_012.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_013.png",
+        "frames": 2
+      },
+      {
+        "file": "walk/hero_walk_3qR_014.png",
+        "frames": 3
+      },
+      {
+        "file": "walk/hero_walk_3qR_015.png",
+        "frames": 3
+      },
+      {
+        "file": "walk/hero_walk_3qR_016.png",
+        "frames": 4
+      }
+    ],
+    "idle_3qR": [
+      {
+        "file": "idle/hero_idle_3qR_001.png",
+        "frames": 9
+      },
+      {
+        "file": "idle/hero_idle_3qR_002.png",
+        "frames": 6
+      },
+      {
+        "file": "idle/hero_idle_3qR_003.png",
+        "frames": 6
+      },
+      {
+        "file": "idle/hero_idle_3qR_004.png",
+        "frames": 5
+      },
+      {
+        "file": "idle/hero_idle_3qR_005.png",
+        "frames": 2
+      },
+      {
+        "file": "idle/hero_idle_3qR_006.png",
+        "frames": 3
+      },
+      {
+        "file": "idle/hero_idle_3qR_007.png",
+        "frames": 3
+      },
+      {
+        "file": "idle/hero_idle_3qR_003.png",
+        "frames": 7
+      },
+      {
+        "file": "idle/hero_idle_3qR_008.png",
+        "frames": 7
+      },
+      {
+        "file": "idle/hero_idle_3qR_001.png",
+        "frames": 16
+      },
+      {
+        "file": "idle/hero_idle_3qR_002.png",
+        "frames": 5
+      },
+      {
+        "file": "idle/hero_idle_3qR_009.png",
+        "frames": 6
+      },
+      {
+        "file": "idle/hero_idle_3qR_010.png",
+        "frames": 6
+      },
+      {
+        "file": "idle/hero_idle_3qR_011.png",
+        "frames": 9
+      },
+      {
+        "file": "idle/hero_idle_3qR_012.png",
+        "frames": 12
+      },
+      {
+        "file": "idle/hero_idle_3qR_001.png",
+        "frames": 7
+      },
+      {
+        "file": "idle/hero_idle_3qR_002.png",
+        "frames": 6
+      },
+      {
+        "file": "idle/hero_idle_3qR_001.png",
+        "frames": 5
+      }
+    ]
+  }
+}

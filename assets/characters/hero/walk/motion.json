@@ -1,0 +1,146 @@
+[
+  {
+    "file": "hero_walk_3qR_001.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_002.png",
+    "support": 0,
+    "sole": 12,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_003.png",
+    "support": 0,
+    "sole": 8,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_004.png",
+    "support": 0,
+    "sole": 4,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_005.png",
+    "support": 0,
+    "sole": 0,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_006.png",
+    "support": 0,
+    "sole": -4,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_007.png",
+    "support": 0,
+    "sole": -8,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_008.png",
+    "support": 0,
+    "sole": -12,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_009.png",
+    "support": 1,
+    "sole": 16,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_010.png",
+    "support": 1,
+    "sole": 12,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_011.png",
+    "support": 1,
+    "sole": 8,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_012.png",
+    "support": 1,
+    "sole": 4,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_013.png",
+    "support": 1,
+    "sole": 0,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_014.png",
+    "support": 1,
+    "sole": -4,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_015.png",
+    "support": 1,
+    "sole": -8,
+    "advance": 4
+  },
+  {
+    "file": "hero_walk_3qR_016.png",
+    "support": 1,
+    "sole": -12,
+    "advance": 4
+  },
+  {
+    "file": "hero_stop_3qR_001.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_002.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_003.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_004.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_005.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_006.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_007.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  },
+  {
+    "file": "hero_stop_3qR_008.png",
+    "support": 0,
+    "sole": 16,
+    "advance": 0
+  }
+]

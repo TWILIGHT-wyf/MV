@@ -2,3 +2,5 @@
 *.blend[0-9]*
 __pycache__/
 *.pyc
+/previews/ch006/frames/
+/previews/ch006/v2/frames/
