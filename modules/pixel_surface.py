@@ -5,12 +5,13 @@ import bpy
 DENSITY = {'near': 64, 'middle': 32, 'far': 16}
 # From mortar/shadow to glint. LIGHT controls the wet highlight per index.
 PALETTES = {
+    'metal': ('101426','192338','293952','485572','775145','be9870'),
     'slate': ('131927','21283e','2e344b','383f56','474d62','606680'),
     'wine': ('280f1c','411422','581d27','702630','87313a','aa4e45'),
     'amber': ('683618','90471a','af6221','c77929','d88b39','eda550'),
     'wood': ('180f19','301523','421e27','542731','672f32','894235'),
 }
-BLEND = {'slate': .86, 'wine': .71, 'wood': .71, 'amber': .47}
+BLEND = {'metal': .58, 'slate': .86, 'wine': .71, 'wood': .71, 'amber': .47}
 LIGHT = (.23,.60,.85,1.03,1.17,1.38)
 ORIGIN = (-1.081,-6.1)
 PITCH = (.609,.407)
@@ -124,7 +125,7 @@ def attach(material,img,kind,density):
         link(mix.outputs[0],emission)
 
 
-def apply(scene):
+def apply(scene, *, pattern=sample, metal=False):
     # Only edit copied slots, leaving shared paints and all hero inks alone.
     specs = [
         ('rain joints','granite','slate','near'),
@@ -133,7 +134,9 @@ def apply(scene):
         ('shopfront','bc7022','amber','near'),
         ('upper storeys','49303e','wine','middle'),
     ]
-    images = {k:packed_tile(k,sample(k)) for k in PALETTES}
+    if metal:
+        specs.append(('Rain rail / foreground','192336','metal','near'))
+    images = {k:packed_tile(k,pattern(k)) for k in dict.fromkeys(row[2] for row in specs)}
     for match,suffix,kind,band in specs:
         obj=next(o for o in scene.objects if match in o.name)
         slot=next(s for s in obj.material_slots if s.material.name.endswith(suffix))
