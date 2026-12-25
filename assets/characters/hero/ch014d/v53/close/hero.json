@@ -1,0 +1,71 @@
+{
+  "canvas": [
+    192,
+    288
+  ],
+  "anchor": [
+    96,
+    276
+  ],
+  "palette": [
+    "100e1a",
+    "191624",
+    "262235",
+    "383449",
+    "51495b",
+    "766979",
+    "1c202e",
+    "30303f",
+    "414151",
+    "525264",
+    "706d7b",
+    "9992a0",
+    "713e46",
+    "a65750",
+    "d88669",
+    "f3ac82",
+    "f9c49a",
+    "ffe0af",
+    "352036",
+    "671e30",
+    "972c38",
+    "cc4841",
+    "a68171",
+    "d6b992",
+    "f4dfb8",
+    "fff0d4",
+    "603838",
+    "a76a43",
+    "e0aa5a",
+    "ffd484",
+    "47729a",
+    "8fc4cd"
+  ],
+  "fps": 24,
+  "clips": {
+    "stand_front": [
+      {
+        "file": "hero_stand_front_001.png",
+        "frames": 1
+      }
+    ],
+    "stand_3qR": [
+      {
+        "file": "hero_stand_3qR_001.png",
+        "frames": 1
+      }
+    ],
+    "stand_right": [
+      {
+        "file": "hero_stand_right_001.png",
+        "frames": 1
+      }
+    ],
+    "stand_back": [
+      {
+        "file": "hero_stand_back_001.png",
+        "frames": 1
+      }
+    ]
+  }
+}

@@ -2,5 +2,35 @@
 *.blend[0-9]*
 __pycache__/
 *.pyc
-/previews/ch006/frames/
-/previews/ch006/v2/frames/
+
+# Rebuildable renders and side-by-side previews from the street tests
+/previews/**/frames/
+/previews/idle/compare.mp4
+/previews/idle/idle.mp4
+/previews/idle/idle_0001.png
+/previews/idle/idle_0036.png
+/previews/idle/idle_0056.png
+/previews/lighting/compare.mp4
+/previews/lighting/light.mp4
+/previews/lighting/light_0001.png
+/previews/lighting/light_0036.png
+/previews/lighting/light_0056.png
+/previews/optics/compare.mp4
+/previews/patterns/compare.mp4
+/previews/patterns/patterns.mp4
+/previews/patterns/patterns_0001.png
+/previews/patterns/patterns_0060.png
+/previews/surface/compare.mp4
+/previews/surface/surface.mp4
+/previews/surface/surface_0001.png
+/previews/surface/surface_0060.png
+/previews/v02_rain/rain.mp4
+
+# Local experiments, Blender output, and machine-specific logs
+/experiments/ds013_face/
+/experiments/ch013/logs/
+/experiments/ch013/native/
+/experiments/ch013/sprite_sheet/
+/experiments/ch013/test_rig.blend
+/previews/ch014*/**/manual*.png
+/CON
