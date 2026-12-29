@@ -85,8 +85,8 @@ def mark(s,labels):
         s.timeline_markers.new(word,frame=frame)
 
 
-def actor(s,cues,strength=1.36,parent=None,tint=None):
-    root,planes = build_player(s,ART/'acting.json',cues,parent=parent)
+def actor(s,cues,strength=1.36,parent=None,tint=None,manifest=ART/'acting.json',tier='normal'):
+    root,planes = build_player(s,manifest,cues,tier=tier,parent=parent)
     for obj in planes.values():
         tree = obj.active_material.node_tree
         emi = next(n for n in tree.nodes if n.type=='EMISSION')
@@ -121,8 +121,8 @@ def type_mesh(text,loc,width,mat,section,angle=0,font=None):
     return obj
 
 
-def save(s,poster):
-    SHOTS.mkdir(exist_ok=True,parents=True)
+def save(s,poster,folder=SHOTS):
+    folder.mkdir(exist_ok=True,parents=True)
     s.frame_set(poster)
     for screen in bpy.data.screens:
         for area in screen.areas:
@@ -134,7 +134,7 @@ def save(s,poster):
                 a.shading.type = 'SOLID'
                 a.shading.light = 'FLAT'
                 a.shading.color_type = 'TEXTURE'
-    target = SHOTS/(s.name+'.blend')
+    target = folder/(s.name+'.blend')
     bpy.ops.wm.save_as_mainfile(filepath=str(target),compress=True)
     bpy.ops.wm.open_mainfile(filepath=str(target))
     s = bpy.context.scene

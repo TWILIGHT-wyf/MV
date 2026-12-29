@@ -1,4 +1,10 @@
 /renders/
+# Local edit with the supplied recording packed inside. Keep source code and silent sets shareable.
+/scenes/acting/cut01/Parallel_01_10.blend
+/scenes/acting/cut02/Parallel_01_10.blend
+/scenes/acting/cut03/Parallel_01_10.blend
+/scenes/acting/cut04/Parallel_01_10.blend
+/output/Parallel_01_10*.mp4
 *.blend[0-9]*
 __pycache__/
 *.pyc
